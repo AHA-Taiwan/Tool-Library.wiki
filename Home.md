@@ -5,11 +5,10 @@
 * 2015年開始，為增加寒暑假非義築施工期間工具使用率、推廣生活木工手作體驗、建立工具維護費來源，因此，成立了可供外界租用及人道建築團隊使用的工具圖書館機制。<br/>
 * 如需申請借出工具者，請詳閱右側1.至5.欄 說明，再提交aha@aha.tw借用申請。<br/>
 
-**使用本系統，所需條件與軟體**
+**使用本系統，所需條件**
 
-1. 擁有一個 [Google 帳號](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
-2. 擁有一個 [Github 帳號](https://github.com/)
-3. 版本控制軟體 [SourceTree](https://www.sourcetreeapp.com/download-archives)
+* 擁有一個 [Google 帳號](https://support.google.com/accounts/answer/27441?hl=zh-Hant)
+
 
 **授權**
 
